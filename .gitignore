@@ -1,0 +1,32 @@
+# --- Python Basics ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+
+# --- Project Datasets (Don't upload these!) ---
+# We ignore the raw and processed data because they are too large for GitHub
+raw_blood_cells_dataset/
+processed_dataset/
+
+# --- YOLO/Training Outputs ---
+# Ignore the project folder containing heavy weights and logs
+Blood_Cancer_Project/
+runs/
+
+# --- Model Weights ---
+*.pt
+*.onnx
+*.tflite
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
